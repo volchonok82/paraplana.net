@@ -82,19 +82,15 @@ main {
 header,
 footer {
   position: sticky;
-  background-image: url(./img/sun_sky_bg.webp);
+  background: transparent;
 }
 header {
   top: 0;
-  background-position: top;
 }
 footer {
   bottom: 0;
-  background-position: bottom;
 }
-._no-webp body,
-._no-webp header,
-._no-webp footer {
+._no-webp body {
   background-image: url(./img/sun_sky_bg.jpg);
 }
 
@@ -198,6 +194,21 @@ footer {
   border-radius: 4px;
   aspect-ratio: 4 / 3;
   object-fit: cover;
+}
+
+.primary-footer .info {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 32px;
+}
+
+.primary-footer .info-block {
+  display: flex;
+  justify-content: center;
+  gap: 4px 32px;
+  flex-wrap: wrap;
 }
 
 .error404 {
